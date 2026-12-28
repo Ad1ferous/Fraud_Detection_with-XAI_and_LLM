@@ -1,3 +1,7 @@
+> **Superseded.** This is the original coursework version. The maintained continuation lives at
+> [SamDerden/Fraud_Detection_with-XAI_and_LLM](https://github.com/SamDerden/Fraud_Detection_with-XAI_and_LLM).
+> This repository is archived and kept for authorship record.
+
 # Сервис детекции подозрительных транзакций в банке с объяснимостью (XAI) и LLM-слоем
 
 ## Описание проекта
